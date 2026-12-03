@@ -1,12 +1,12 @@
-# Syncfusion<sup>&reg;</sup> ASP.NET MVC Control Examples
+# Syncfusion<sup>&reg;</sup> ASP.NET MVC File Manager Control Examples
 
-This repository contains the demos of [Syncfusion<sup>&reg;</sup> ASP.NET MVC Controls](https://www.syncfusion.com/aspnet-mvc-ui-controls/). This is the best place to check our controls to get more insight into the usage of APIs.
+This repository contains the demos of the [Syncfusion<sup>&reg;</sup> ASP.NET MVC File Manager](https://help.syncfusion.com/file-manager-sdk/asp-net-mvc/getting-started) control. It demonstrates the features and APIs of the File Manager control.
 
-The following topics can help you to use the Syncfusion<sup>&reg;</sup> ASP.NET MVC Controls and run this application in your local.
+The following topics can help you to use the Syncfusion<sup>&reg;</sup> ASP.NET MVC File Manager control and run this application in your local.
 
 * [Requirements to run the demo](#requirements-to-run-the-demo)
 * [How to run the demo](#how-to-run-the-demo)
-* [ASP.NET MVC documentation](https://ej2.syncfusion.com/aspnetmvc/documentation/introduction)
+* [ASP.NET MVC File Manager documentation](https://help.syncfusion.com/file-manager-sdk/asp-net-mvc/getting-started)
 * [ASP.NET MVC Controls Catalog](#aspnet-mvc-controls-catalog)
 * [License](#license)
 * [Support and feedback](#support-and-feedback)

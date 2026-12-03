@@ -1,12 +1,12 @@
-# Syncfusion<sup>&reg;</sup> ASP.NET Core Control Examples
+# Syncfusion<sup>&reg;</sup> ASP.NET Core File Manager Control Examples
 
-This repository contains the demos of [Syncfusion<sup>&reg;</sup> ASP.NET Core Controls](https://www.syncfusion.com/aspnet-core-ui-controls/). This is the best place to check the controls to get more insight into the usage of APIs.
+This repository contains the demos of the [Syncfusion<sup>&reg;</sup> ASP.NET Core File Manager](https://help.syncfusion.com/file-manager-sdk/asp-net-core/getting-started) control. It demonstrates the features and APIs of the File Manager control.
 
-The following topics can help you to use the Syncfusion<sup>&reg;</sup> ASP.NET Core Controls and run this application in your local.
+The following topics can help you to use the Syncfusion<sup>&reg;</sup> ASP.NET Core File Manager control and run this application in your local.
 
 * [Requirements to run the demo](#requirements-to-run-the-demo)
 * [How to run the demo](#run-the-demo-using-net-cli)
-* [ASP.NET Core documentation](https://ej2.syncfusion.com/aspnetcore/documentation/introduction)
+* [ASP.NET Core File Manager documentation](https://help.syncfusion.com/file-manager-sdk/asp-net-core/getting-started)
 * [ASP.NET Core Controls Catalog](#aspnet-core-controls-catalog)
 * [License](#license)
 * [Support and feedback](#support-and-feedback)
