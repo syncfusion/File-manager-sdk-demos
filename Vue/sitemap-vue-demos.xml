@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+ 
+  <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/file-manager/access-control/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/file-manager/amazon-s3-provider/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/file-manager/azure-service/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/file-manager/custom-thumbnail/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/file-manager/default/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/file-manager/directory-upload/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/file-manager/drag-drop/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/file-manager/file-upload/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/file-manager/firebase/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/file-manager/flat-data/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/file-manager/FTPFileProvider/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/file-manager/ibm-cos-node-file-provider/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/file-manager/nodejs-file-provider/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/file-manager/overview/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/file-manager/sequential-upload/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/file-manager/sql-server-provider/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/file-manager/template/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/file-manager/virtualization/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+  </urlset>
