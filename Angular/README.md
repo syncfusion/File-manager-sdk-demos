@@ -1,6 +1,6 @@
 # Syncfusion<sup>&reg;</sup> Angular File Manager Component Examples
 
-This repository contains the demos of the [Syncfusion<sup>&reg;</sup> Angular File Manager](https://help.syncfusion.com/file-manager-sdk/angular/getting-started) component. It demonstrates the features and APIs of the File Manager control.
+This repository contains the demos of the [Syncfusion<sup>&reg;</sup> Angular File Manager](https://help.syncfusion.com/file-manager-sdk/angular/getting-started) component. It demonstrates the features and APIs of the File Manager component.
 
 ## Prerequisites
 

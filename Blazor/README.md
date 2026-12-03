@@ -1,10 +1,10 @@
 # Syncfusion<sup>&reg;</sup> Blazor File Manager Component Examples
 
-This repository contains the demos of the [Syncfusion<sup>&reg;</sup> Blazor File Manager](https://help.syncfusion.com/file-manager-sdk/blazor/getting-started-with-web-app) component. It demonstrates the features and APIs of the File Manager control.
+This repository contains the demos of the [Syncfusion<sup>&reg;</sup> Blazor File Manager](https://help.syncfusion.com/file-manager-sdk/blazor/getting-started-with-web-app) component. It demonstrates the features and APIs of the File Manager component.
 
 ## Requirements to Run the Demo
 
-* [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
+* [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0), [.NET 9 SDK](https://dotnet.microsoft.com/download/dotnet/9.0), or [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
 
 ## Overview
 
@@ -18,10 +18,34 @@ This folder contains project and solution files for Blazor Server demos and Blaz
 
 Open a command prompt from the repository root directory and run one of the following commands:
 
+* To run the .NET 8 Blazor Server Demos project:
+
+  ```bash
+  dotnet run --project ".\blazor\Blazor-Server-Demos\Blazor_Server_Demos_NET8.csproj"
+  ```
+
+* To run the .NET 9 Blazor Server Demos project:
+
+  ```bash
+  dotnet run --project ".\blazor\Blazor-Server-Demos\Blazor_Server_Demos_NET9.csproj"
+  ```
+
 * To run the .NET 10 Blazor Server Demos project:
 
   ```bash
   dotnet run --project ".\blazor\Blazor-Server-Demos\Blazor_Server_Demos_NET10.csproj"
+  ```
+
+* To run the .NET 8 Blazor WASM Demos project:
+
+  ```bash
+  dotnet run --project ".\blazor\Blazor-WASM-Demos\Blazor_WASM_Demos\Blazor_WASM_Demos_NET8.csproj"
+  ```
+
+* To run the .NET 9 Blazor WASM Demos project:
+
+  ```bash
+  dotnet run --project ".\blazor\Blazor-WASM-Demos\Blazor_WASM_Demos\Blazor_WASM_Demos_NET9.csproj"
   ```
 
 * To run the .NET 10 Blazor WASM Demos project:

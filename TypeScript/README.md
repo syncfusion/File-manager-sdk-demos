@@ -1,6 +1,6 @@
-# Syncfusion<sup>&reg;</sup> TypeScript File Manager Component Examples
+# Syncfusion<sup>&reg;</sup> TypeScript File Manager Control Examples
 
-This repository contains the demos of the [Syncfusion<sup>&reg;</sup> TypeScript File Manager](https://help.syncfusion.com/file-manager-sdk/typescript/getting-started) component. It demonstrates the features and APIs of the File Manager control.
+This repository contains the demos of the [Syncfusion<sup>&reg;</sup> TypeScript File Manager](https://help.syncfusion.com/file-manager-sdk/typescript/getting-started) control. It demonstrates the features and APIs of the File Manager control.
 
 ## Prerequisites
 
@@ -23,7 +23,7 @@ This repository contains the demos of the [Syncfusion<sup>&reg;</sup> TypeScript
 
 ## License
 
-Syncfusion<sup>&reg;</sup> TypeScript Components is available under the Syncfusion<sup>&reg;</sup> Essential Studio<sup>&reg;</sup> program, and can be licensed either under the Syncfusion<sup>&reg;</sup> Community License Program or the Syncfusion<sup>&reg;</sup> commercial license.
+Syncfusion<sup>&reg;</sup> TypeScript Controls is available under the Syncfusion<sup>&reg;</sup> Essential Studio<sup>&reg;</sup> program, and can be licensed either under the Syncfusion<sup>&reg;</sup> Community License Program or the Syncfusion<sup>&reg;</sup> commercial license.
 
 To be qualified for the Syncfusion<sup>&reg;</sup> Community License Program, you must have gross revenue of less than one (1) million U.S. dollars (USD 1,000,000.00) per year and have less than five (5) developers in your organization, and agree to be bound by Syncfusion<sup>&reg;</sup> terms and conditions.
 
