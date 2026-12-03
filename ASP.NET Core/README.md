@@ -13,25 +13,22 @@ The following topics can help you to use the Syncfusion<sup>&reg;</sup> ASP.NET 
 
 ## Requirements to run the demo
 
+* [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
 * [System requirements](https://ej2.syncfusion.com/aspnetcore/documentation/system-requirements/)
 
 ## Overview
 
-This repository contains the .NET 8 and .NET 9 project and solution files.
+This repository contains the .NET 10 project and solution files for the Syncfusion<sup>&reg;</sup> ASP.NET Core File Manager demos.
 
 ### Run the demo using .NET CLI
 
-* Open the command prompt from the demos directory.
-* Run the demo using the following command.
+* Open the command prompt from the `ASP.NET Core` directory.
+* Restore dependencies and run the demo using the following commands:
 
-   To run .NET 8 ASP.NET Core project
-   > `dotnet run --project EJ2CoreSampleBrowser_NET8.csproj`
-
-   To run .NET 9 ASP.NET Core project
-   > `dotnet run --project EJ2CoreSampleBrowser_NET9.csproj`
-   
-   To run .NET 10 ASP.NET Core project
-   > `dotnet run --project EJ2CoreSampleBrowser_NET10.csproj`
+  ```bash
+  dotnet restore EJ2CoreSampleBrowser_NET10.csproj
+  dotnet run --project EJ2CoreSampleBrowser_NET10.csproj
+  ```
 
 ### Run the demo using Visual Studio
 

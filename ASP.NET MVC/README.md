@@ -13,16 +13,14 @@ The following topics can help you to use the Syncfusion<sup>&reg;</sup> ASP.NET 
 
 ## Requirements to run the demo
 
+* Visual Studio with the **ASP.NET and web development** workload and the **.NET Framework 4.6.2 targeting pack** installed.
 * [System requirements](https://ej2.syncfusion.com/aspnetmvc/documentation/system-requirements/)
 
 ## How to run the demo
 
-* Clone the repository.
-* Open the command prompt and run the command `npm install` to install the required node modules.
-* [Download](https://www.nuget.org/downloads) 'nuget.exe' and place it root directory.
-* Next, run the `gulp mvc-version-update` command to update the package versions to their latest versions.
-* Open the `EJ2MVCSampleBrowser.sln` file using Visual Studio 2019/2022.
-* Press `Ctrl + F5` to run the sample.
+* Open `EJ2MVCSampleBrowser.sln` in Visual Studio.
+* In Solution Explorer, right-click the solution and select **Restore NuGet Packages**, and wait for the restore to finish.
+* Select **IIS Express** in the run target dropdown, then press `Ctrl+F5` to run without debugging, or `F5` to run with debugging.
 
 ## Troubleshoot
 

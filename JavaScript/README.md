@@ -1,104 +1,47 @@
-# JavaScript Sample Browser
+# Syncfusion<sup>&reg;</sup> JavaScript File Manager Component Examples
 
-## Adding New Sample
+This repository contains the demos of the [Syncfusion<sup>&reg;</sup> JavaScript File Manager](https://help.syncfusion.com/file-manager-sdk/javascript/es5-getting-started) component. It demonstrates the features and APIs of the File Manager control.
 
-Create your new folder in 'src' location and name the folder as control name. Example: “button” or "list-view".
+## Prerequisites
 
-Add your sample order in the `src/common/sampleOrder.json` with corresponding category.
+* [Node.js](https://nodejs.org/) and npm
 
-**Note:** Do not use whitespace at any cause in the folder’s name. Use “-” instead of space.
+## How to Run the Demo
 
+1. Open a terminal in the `JavaScript` directory.
+2. Install the dependencies:
 
-### Configure the folder and sample
+   ```bash
+   npm i
+   ```
 
-Create the “sample.json” file inside of your control folder.  Create your sample html and js file in same folder also the html and js files should have the same names.
+3. Start the local server:
 
-**Note:** Do not use whitespace at any cause in the file’s name. Use “-” instead of space.
+   ```bash
+   npx --yes http-server . -p 8000
+   ```
 
+## License
 
-### Configure Sample JSON
+Syncfusion<sup>&reg;</sup> JavaScript Components is available under the Syncfusion<sup>&reg;</sup> Essential Studio<sup>&reg;</sup> program, and can be licensed either under the Syncfusion<sup>&reg;</sup> Community License Program or the Syncfusion<sup>&reg;</sup> commercial license.
 
-Configure your sample json file as like below code snippet.
+To be qualified for the Syncfusion<sup>&reg;</sup> Community License Program, you must have gross revenue of less than one (1) million U.S. dollars (USD 1,000,000.00) per year and have less than five (5) developers in your organization, and agree to be bound by Syncfusion<sup>&reg;</sup> terms and conditions.
 
-```
-{
-    "name": "Grid",
-    "directory": "grid",
-    "category": "Grid",
-    "samples": [
-        { "url": "localdata", "name": "Local Data", "category": "Data Binding" },
-        { "url": "remotedata", "name": "Remote Data", "category": "Data Binding" },
-        { "url": "autowrap", "name": "AutoWrap Column Cells", "category": "Columns" },
-        { "url": "showhide", "name": "Show or Hide Column", "category": "Columns" }
-    ],
-    "dataSourcePath": "src/grid/datasource.js"
-}
-```
-**Note:** To exculde a sample in the device you need to set `hideOnDevice` as true for the sample json file.
+Customers who do not qualify for the community license can contact sales@syncfusion.com for commercial licensing options.
 
-**Fields Description:**
+You may not use this product without first purchasing a Community License or a Commercial License, as well as agreeing to and complying with Syncfusion<sup>&reg;</sup> license terms and conditions.
 
-* _name :_ It can be any string that you want to show a component name.
+The Syncfusion<sup>&reg;</sup> license that contains the terms and conditions can be found at
+[https://www.syncfusion.com/content/downloads/syncfusion_license.pdf](https://www.syncfusion.com/content/downloads/syncfusion_license.pdf)
 
-* _directory :_ Specifies that your sample's directory name.
+## Support and Feedback
 
-* _category :_ Specify that your sample comes under which category.
+* For any other queries, reach the [Syncfusion<sup>&reg;</sup> support team](https://support.syncfusion.com/) or post the queries through the [community forums](https://www.syncfusion.com/forums).
 
-* _dataSourcePath :_ Specify that your data source file Path (Optional).
+* To renew the subscription, click [here](https://www.syncfusion.com/sales/products) or contact our sales team at <salessupport@syncfusion.com>.
 
-* _samples :_ Specify array of samples in your control.
+* Don't see what you need? Please request it in our [feedback portal](https://www.syncfusion.com/feedback).
 
-* _samples.url :_ specifies the file name without extension.
+## See Also
 
-* _samples.name :_ It can be any string that you want to show a sample name.
-
-* _samples.category :_ Specify that your sample comes under which category.
-
-
-## Adding datasource components
-
-To add datasource file for the component, you need to include the `dataSourcePath` option which need to map the datasource file path in the component's sample.json. 
-
-refer the below link for config
-
-https://github.com/syncfusion/ej2-javascript-samples/blob/master/src/grid/sample.json#L7
-
-The sample datasource file need to store the json in window variable.
-
-Each component's datasource window variable name must be unique.
-
-For example datasource for grid must be stored as `window.gridData`.
-
-Refer the below datasource file for further reference
-
-https://github.com/syncfusion/ej2-javascript-samples/blob/master/src/grid/data-source.js
-
-**Note:** Each component should include one datasource file only.
-
-## Run the sample browser
-
-We can run the sample browser with two commands
-
-1. **gulp _serve_** – run the sample browser alone.
-2. **gulp _watch_** – run the sample browser and monitor typescript as well. This will help at development time. If any changes detect means it will automatically compile and browser will reloaded.
-
-```
-gulp serve
-```
-
-
-**Access URLs:**
-
-Local URL is works only in your machine.
-
-```
-http://localhost:3000
-```
-
-External URL is works in all locally connected LAN. (You can use to see sample browser in mobile).
-
-```
-http://your-ip-address:3000
-```
-
-**Note:** Here, The mentioned IP is your local machine IP Address.
+* [JavaScript File Manager Documentation](https://help.syncfusion.com/file-manager-sdk/javascript/es5-getting-started)
