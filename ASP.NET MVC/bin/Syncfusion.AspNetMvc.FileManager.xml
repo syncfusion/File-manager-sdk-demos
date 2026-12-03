@@ -1,0 +1,2165 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.AspNetMvc.FileManager</name>
+    </assembly>
+    <members>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerAjaxSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerAjaxSettings.DownloadUrl">
+            <summary>
+            Specifies URL to download the files from server.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerAjaxSettings.GetImageUrl">
+            <summary>
+            Specifies URL to get the images from server.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerAjaxSettings.UploadUrl">
+            <summary>
+            Specifies URL to upload the files to server.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerAjaxSettings.Url">
+            <summary>
+            Specifies URL to read the files from server.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerAjaxSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerAjaxSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerColumn.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerColumn.AllowResizing">
+            <summary>
+            If `allowResizing` set to false, it disables resize option of a particular column.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerColumn.AllowSorting">
+            <summary>
+            If `allowSorting` set to false, then it disables sorting option of a particular column.
+            By default all columns are sortable.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerColumn.CustomAttributes">
+            <summary>
+            The CSS styles and attributes of the content cells of a particular column can be customized.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerColumn.CustomFormat">
+            <summary>
+            It is used to change display value with the given format and does not affect the original data.
+            Gets the format from the user which can be standard or custom
+            [`number`](https://ej2.syncfusion.com/aspnetmvc/documentation/common/internationalization/#manipulating-numbers)
+            and [`date`](https://ej2.syncfusion.com/aspnetmvc/documentation/common/internationalization/#manipulating-datetime) formats.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerColumn.Field">
+            <summary>
+            Defines the field name of column which is mapped with mapping name of DataSource.
+            The bounded columns can be sort, filter and group etc.,
+            The `field` name must be a valid JavaScript identifier,
+            the first character must be an alphabet and should not contain spaces and special characters.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerColumn.Format">
+            <summary>
+            It is used to change display value with the given format and does not affect the original data.
+            Gets the format from the user which can be standard or custom
+            [`number`](https://ej2.syncfusion.com/aspnetmvc/documentation/common/internationalization/#manipulating-numbers)
+            and [`date`](https://ej2.syncfusion.com/aspnetmvc/documentation/common/internationalization/#manipulating-datetime) formats.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerColumn.HeaderTemplate">
+            <summary>
+            Defines the column template as string or HTML element ID which is used to add customized element in the column header.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerColumn.HeaderText">
+            <summary>
+            Defines the header text of column which is used to display in column header.
+            If `headerText` is not defined, then field name value will be assigned to header text.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerColumn.HeaderTextAlign">
+            <summary>
+            Define the alignment of column header which is used to align the text of column header.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerColumn.HideAtMedia">
+            <summary>
+            Column visibility can change based on [`Media Queries`](http://cssmediaqueries.com/what-are-css-media-queries.html).
+            `hideAtMedia` accepts only valid Media Queries.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerColumn.IsPrimaryKey">
+            <summary>
+            If `isPrimaryKey` is set to true, considers this column as the primary key constraint.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerColumn.MaxWidth">
+            <summary>
+            Defines the maximum width of the column in pixel or percentage, which will restrict resizing beyond this pixel or percentage.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerColumn.MinWidth">
+            <summary>
+            Defines the minimum width of the column in pixels or percentage.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerColumn.SortComparer">
+            <summary>
+            Defines the custom sort comparer function.
+            The sort comparer function has the same functionality like
+            [`Array.sort`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort) sort comparer.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerColumn.Template">
+            <summary>
+            Defines the column template that renders customized element in each cell of the column.
+            It accepts either [template string](https://ej2.syncfusion.com/documentation/common/template-engine/) or HTML element ID.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerColumn.TextAlign">
+            <summary>
+            Defines the alignment of the column in both header and content cells.
+            </summary>
+            <value>
+            The default value is TextAlign.Left
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerColumn.Type">
+            <summary>
+            Defines the data type of the column.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerColumn.Width">
+            <summary>
+            Defines the width of the column in pixels or percentage.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerColumns.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerColumns.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerColumns.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerContextMenuSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerContextMenuSettings.File">
+            <summary>
+            Specifies the array of string or object that is used to configure file items.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerContextMenuSettings.Folder">
+            <summary>
+            An array of string or object that is used to configure folder items.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerContextMenuSettings.Layout">
+            <summary>
+            An array of string or object that is used to configure layout items.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerContextMenuSettings.Visible">
+            <summary>
+            Enables or disables the ContextMenu.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerContextMenuSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerContextMenuSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerDetailsViewSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerDetailsViewSettings.ColumnResizing">
+            <summary>
+            If `columnResizing` is set to true, Grid columns can be resized.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerDetailsViewSettings.Columns">
+            <summary>
+            Specifies the customizable details view.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerDetailsViewSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerDetailsViewSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.AjaxSettings">
+            <summary>
+            Specifies the AJAX settings of the file manager.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.AllowDragAndDrop">
+            <summary>
+            Enables or disables drag-and-drop of files.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.AllowMultiSelection">
+            <summary>
+            Enables or disables the multiple files selection of the file manager.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.ContextMenuSettings">
+            <summary>
+            Specifies the context menu settings of the file manager.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.CssClass">
+            <summary>
+            Specifies the root CSS class of the file manager that allows you to customize the appearance by overriding the styles.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.DetailsViewSettings">
+            <summary>
+            Specifies the details view settings of the file manager.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.EnableHtmlSanitizer">
+            <summary>
+            Defines whether to allow the cross-scripting site or not.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.EnablePersistence">
+            <summary>
+            Enables or disables persisting component's state between page reloads. If enabled, the following APIs will persist:
+            1. `view`: Represents the previous view of the file manager.
+            2. `path`: Represents the previous path of the file manager.
+            3. `selectedItems`: Represents the previous selected items in the file manager.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.EnableRangeSelection">
+            <summary>
+            Gets or sets a value that indicates whether the File Manager allows multiple items selection with mouse dragging.
+            Set this property to true to allow users to select multiple items with mouse drag as like file explorer. Hover over
+            the files or folders and drag the mouse to select the required items.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.EnableWebMcp">
+            <summary>
+            Specifies whether the WebMCP integration is enabled in the File Manager.
+            When set to `true`, the File Manager provides a set of tools with schemas and execute functions
+            that allow AI models to perform actions within the File Manager context.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.EnableVirtualization">
+            <summary>
+            Gets or sets a value that enables/disables the virtualization feature of the File Manager.
+            When enabled, the File Manager will only load a subset of files and folders based on the size of the view port, with the rest being loaded dynamically as the user scrolls vertically through the list.
+            This can improve performance when dealing with a large number of files and folders, as it reduces the initial load time and memory usage.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.FileSystemData">
+            <summary>
+            Specifies the array of data to populate folders/files in the File Manager.
+            The mandatory fields to be included in the JSON data are defined in fileData interface.
+            This interface can be extended to add additional fields as required.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.Height">
+            <summary>
+            Specifies the height of the file manager.
+            </summary>
+            <value>
+            The default value is "400px"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.LargeIconsTemplate">
+            <summary>
+            Specifies a template to render customized content for all the files or folders in the large icons view. If the `largeIconsTemplate` property
+            is set, the template content overrides the displayed files or folders text in the File Manager large icons view. The property accepts template string
+            or HTML element ID holding the content.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.NavigationPaneSettings">
+            <summary>
+            Specifies the navigationpane settings of the file manager.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.NavigationPaneTemplate">
+            <summary>
+            Specifies a template to render customized content for all the nodes. If the `navigationPaneTemplate` property
+            is set, the template content overrides the displayed node text in the File Manager navigation pane.
+            The property accepts a template string or HTML element ID holding the content.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.Path">
+            <summary>
+            Specifies the current path of the file manager.
+            </summary>
+            <value>
+            The default value is "/"
+            </value>
+        </member>
+        <!-- Badly formed XML comment ignored for member "P:Syncfusion.EJ2.FileManager.FileManager.PopupTarget" -->
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.RootAliasName">
+            <summary>
+            Specifies the root folder alias name in file manager
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.SearchSettings">
+            <summary>
+            Specifies the search settings of the file manager.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.SelectedItems">
+            <summary>
+            Specifies the selected folders and files name of the  file manager.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.ShowFileExtension">
+            <summary>
+            Shows or hides the file extension in file manager.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.ShowHiddenItems">
+            <summary>
+            Determines whether to show or hide hidden files and folders.
+            This is applicable only for storage systems that support attributes for controlling the visibility of data, including physical file directories and custom flat data handlers.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.ShowItemCheckBoxes">
+            <summary>
+            Gets or sets a boolean value that determines whether to display checkboxes in the file manager. If enabled, checkboxes are shown for files or folders on hover.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.ShowThumbnail">
+            <summary>
+            Shows or hides the thumbnail images in largeicons view.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.SortBy">
+            <summary>
+            Specifies the field name being used as the sorting criteria to sort the files of the file manager component.
+            </summary>
+            <value>
+            The default value is "name"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.SortComparer">
+            <summary>
+            Defines the custom sorting function.
+            The sort comparer function has the same functionality like
+            [`Array.sort`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort) sort comparer.
+            This can be used to customize the default sorting functionalities with required comparison values.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.SortOrder">
+            <summary>
+            Specifies a value that indicates whether the folders and files are sorted in the ascending or descending order,
+            or they are not sorted at all. The available types of sort orders are,
+            `None` - Indicates that the folders and files are not sorted.
+            `Ascending` - Indicates that the folders and files are sorted in the ascending order.
+            `Descending` - Indicates that the folders and files are sorted in the descending order.
+            </summary>
+            <value>
+            The default value is SortOrder.Ascending
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.ToolbarItems">
+            <summary>
+            An array of items that are used to configure File Manager toolbar items.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.ToolbarSettings">
+            <summary>
+            Specifies the group of items aligned horizontally in the toolbar.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.UploadSettings">
+            <summary>
+            Specifies the upload settings for the file manager.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.View">
+            <summary>
+            Specifies the initial view of the file manager.
+            With the help of this property, initial view can be changed to details or largeicons view. The available views are:
+             `LargeIcons`
+             `Details`
+            </summary>
+            <value>
+            The default value is ViewType.LargeIcons
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.Width">
+            <summary>
+            Specifies the width of the file manager.
+            </summary>
+            <value>
+            The default value is "100%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.BeforeDelete">
+            <summary>
+            This event is triggered before the deletion of a file or folder occurs. It can be utilized to prevent the deletion of specific files or folders. Any actions, such as displaying a spinner for deletion, can be implemented here.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.BeforeDownload">
+            <summary>
+            Triggers before sending the download request to the server.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.BeforeFolderCreate">
+            <summary>
+            This event is triggered before a folder is created. It allows for the restriction of folder creation based on the application's use case.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.BeforeImageLoad">
+            <summary>
+            Triggers before sending the getImage request to the server.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.BeforeMove">
+            <summary>
+            This event is triggered when a file or folder begins to move from its current path through a copy/cut and paste action.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.BeforePopupClose">
+            <summary>
+            Triggers before the dialog is closed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.BeforePopupOpen">
+            <summary>
+            Triggers before the dialog is opened.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.BeforeRename">
+            <summary>
+            This event is triggered when a file or folder is about to be renamed. It allows for the restriction of the rename action for specific folders or files by utilizing the cancel option.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.BeforeSend">
+            <summary>
+            Triggers before sending the AJAX request to the server.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.BeforeWebMcpToolExecute">
+            <summary>
+            Triggers before a WebMCP tool execution begins.
+            Use this event to inspect, modify, or cancel the tool execution before it takes effect.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.Created">
+            <summary>
+            Triggers when the file manager component is created.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.Delete">
+            <summary>
+            This event is triggered after the file or folder is deleted successfully. The deleted file or folder details can be retrieved here. Additionally, custom elements' visibility can be managed here based on the application's use case.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.Destroyed">
+            <summary>
+            Triggers when the file manager component is destroyed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.Failure">
+            <summary>
+            Triggers when the AJAX request is failed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.FileDragStart">
+            <summary>
+            Triggers when the file/folder dragging is started.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.FileDragStop">
+            <summary>
+            Triggers when the file/folder is about to be dropped at the target.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.FileDragging">
+            <summary>
+            Triggers while dragging the file/folder.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.FileDropped">
+            <summary>
+            Triggers when the file/folder is dropped.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.FileLoad">
+            <summary>
+            Triggers before the file/folder is rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.FileOpen">
+            <summary>
+            Triggers before the file/folder is opened.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.FileSelect">
+            <summary>
+            Triggers when the file/folder is selected/unselected.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.FileSelection">
+            <summary>
+            Triggers before the file/folder is selected.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.FolderCreate">
+            <summary>
+            This event is triggered when a folder is successfully created. It provides an opportunity to retrieve details about the newly created folder.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.MenuClick">
+            <summary>
+            Triggers when the context menu item is clicked.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.MenuClose">
+            <summary>
+            Triggers before the context menu is closed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.MenuOpen">
+            <summary>
+            Triggers before the context menu is opened.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.Move">
+            <summary>
+            This event is triggered when a file or folder is pasted into the destination path.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.PopupClose">
+            <summary>
+            Triggers when the dialog is closed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.PopupOpen">
+            <summary>
+            Triggers when the dialog is opened.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.Rename">
+            <summary>
+            This event is triggered when a file or folder is successfully renamed. It provides an opportunity to fetch details about the renamed file.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.Search">
+            <summary>
+            This event is triggered when a search action occurs in the search bar of the File Manager component. It triggers each character entered in the input during the search process.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.Success">
+            <summary>
+            Triggers when the AJAX request is success.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.ToolbarClick">
+            <summary>
+            Triggers when the toolbar item is clicked.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.ToolbarCreate">
+            <summary>
+            Triggers before creating the toolbar.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManager.UploadListCreate">
+            <summary>
+            Triggers before rendering each file item in upload dialog box.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerAjaxSettingsBuilder.DownloadUrl(System.String)">
+            <summary>
+            Specifies URL to download the files from server.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerAjaxSettingsBuilder.GetImageUrl(System.String)">
+            <summary>
+            Specifies URL to get the images from server.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerAjaxSettingsBuilder.UploadUrl(System.String)">
+            <summary>
+            Specifies URL to upload the files to server.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerAjaxSettingsBuilder.Url(System.String)">
+            <summary>
+            Specifies URL to read the files from server.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.FileManager.FileManagerBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.AjaxSettings(Syncfusion.EJ2.FileManager.FileManagerAjaxSettings)">
+            <summary>
+            Specifies the AJAX settings of the file manager.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.AllowDragAndDrop(System.Boolean)">
+            <summary>
+            Enables or disables drag-and-drop of files.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.AllowMultiSelection(System.Boolean)">
+            <summary>
+            Enables or disables the multiple files selection of the file manager.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.ContextMenuSettings(Syncfusion.EJ2.FileManager.FileManagerContextMenuSettings)">
+            <summary>
+            Specifies the context menu settings of the file manager.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.CssClass(System.String)">
+            <summary>
+            Specifies the root CSS class of the file manager that allows you to customize the appearance by overriding the styles.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.DetailsViewSettings(Syncfusion.EJ2.FileManager.FileManagerDetailsViewSettings)">
+            <summary>
+            Specifies the details view settings of the file manager.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.EnableHtmlSanitizer(System.Boolean)">
+            <summary>
+            Defines whether to allow the cross-scripting site or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enables or disables persisting component's state between page reloads. If enabled, the following APIs will persist:
+            1. `view`: Represents the previous view of the file manager.
+            2. `path`: Represents the previous path of the file manager.
+            3. `selectedItems`: Represents the previous selected items in the file manager.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.EnableRangeSelection(System.Boolean)">
+            <summary>
+            Gets or sets a value that indicates whether the File Manager allows multiple items selection with mouse dragging.
+            Set this property to true to allow users to select multiple items with mouse drag as like file explorer. Hover over
+            the files or folders and drag the mouse to select the required items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.EnableWebMcp(System.Boolean)">
+            <summary>
+            Specifies whether the WebMCP integration is enabled in the File Manager.
+            When set to `true`, the File Manager provides a set of tools with schemas and execute functions
+            that allow AI models to perform actions within the File Manager context.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.EnableVirtualization(System.Boolean)">
+            <summary>
+            Gets or sets a value that enables/disables the virtualization feature of the File Manager.
+            When enabled, the File Manager will only load a subset of files and folders based on the size of the view port, with the rest being loaded dynamically as the user scrolls vertically through the list.
+            This can improve performance when dealing with a large number of files and folders, as it reduces the initial load time and memory usage.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.FileSystemData(System.Object)">
+            <summary>
+            Specifies the array of data to populate folders/files in the File Manager.
+            The mandatory fields to be included in the JSON data are defined in fileData interface.
+            This interface can be extended to add additional fields as required.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.Height(System.String)">
+            <summary>
+            Specifies the height of the file manager.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.Height(System.Double)">
+            <summary>
+            Specifies the height of the file manager.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.LargeIconsTemplate(System.String)">
+            <summary>
+            Specifies a template to render customized content for all the files or folders in the large icons view. If the `largeIconsTemplate` property
+            is set, the template content overrides the displayed files or folders text in the File Manager large icons view. The property accepts template string
+            or HTML element ID holding the content.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.NavigationPaneSettings(Syncfusion.EJ2.FileManager.FileManagerNavigationPaneSettings)">
+            <summary>
+            Specifies the navigationpane settings of the file manager.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.NavigationPaneTemplate(System.String)">
+            <summary>
+            Specifies a template to render customized content for all the nodes. If the `navigationPaneTemplate` property
+            is set, the template content overrides the displayed node text in the File Manager navigation pane.
+            The property accepts a template string or HTML element ID holding the content.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.Path(System.String)">
+            <summary>
+            Specifies the current path of the file manager.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.PopupTarget(System.String)">
+            <summary>
+            Specifies the target element in which the File Manager’s dialog will be displayed.
+            The default value is null, which refers to the File Manager element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.RootAliasName(System.String)">
+            <summary>
+            Specifies the root folder alias name in file manager
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.SearchSettings(Syncfusion.EJ2.FileManager.FileManagerSearchSettings)">
+            <summary>
+            Specifies the search settings of the file manager.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.SelectedItems(System.String[])">
+            <summary>
+            Specifies the selected folders and files name of the  file manager.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.ShowFileExtension(System.Boolean)">
+            <summary>
+            Shows or hides the file extension in file manager.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.ShowHiddenItems(System.Boolean)">
+            <summary>
+            Determines whether to show or hide hidden files and folders.
+            This is applicable only for storage systems that support attributes for controlling the visibility of data, including physical file directories and custom flat data handlers.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.ShowItemCheckBoxes(System.Boolean)">
+            <summary>
+            Gets or sets a boolean value that determines whether to display checkboxes in the file manager. If enabled, checkboxes are shown for files or folders on hover.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.ShowThumbnail(System.Boolean)">
+            <summary>
+            Shows or hides the thumbnail images in largeicons view.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.SortBy(System.String)">
+            <summary>
+            Specifies the field name being used as the sorting criteria to sort the files of the file manager component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.SortComparer(System.String)">
+            <summary>
+            Defines the custom sorting function.
+            The sort comparer function has the same functionality like
+            [`Array.sort`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort) sort comparer.
+            This can be used to customize the default sorting functionalities with required comparison values.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.SortOrder(Syncfusion.EJ2.FileManager.SortOrder)">
+            <summary>
+            Specifies a value that indicates whether the folders and files are sorted in the ascending or descending order,
+            or they are not sorted at all. The available types of sort orders are,
+            `None` - Indicates that the folders and files are not sorted.
+            `Ascending` - Indicates that the folders and files are sorted in the ascending order.
+            `Descending` - Indicates that the folders and files are sorted in the descending order.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.ToolbarItems(System.Collections.Generic.List{Syncfusion.EJ2.FileManager.FileManagerToolbarItem})">
+            <summary>
+            An array of items that are used to configure File Manager toolbar items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.ToolbarSettings(Syncfusion.EJ2.FileManager.FileManagerToolbarSettings)">
+            <summary>
+            Specifies the group of items aligned horizontally in the toolbar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.UploadSettings(Syncfusion.EJ2.FileManager.FileManagerUploadSettings)">
+            <summary>
+            Specifies the upload settings for the file manager.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.View(Syncfusion.EJ2.FileManager.ViewType)">
+            <summary>
+            Specifies the initial view of the file manager.
+            With the help of this property, initial view can be changed to details or largeicons view. The available views are:
+             `LargeIcons`
+             `Details`
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.Width(System.String)">
+            <summary>
+            Specifies the width of the file manager.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.Width(System.Double)">
+            <summary>
+            Specifies the width of the file manager.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.BeforeDelete(System.String)">
+            <summary>
+            This event is triggered before the deletion of a file or folder occurs. It can be utilized to prevent the deletion of specific files or folders. Any actions, such as displaying a spinner for deletion, can be implemented here.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.BeforeDownload(System.String)">
+            <summary>
+            Triggers before sending the download request to the server.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.BeforeFolderCreate(System.String)">
+            <summary>
+            This event is triggered before a folder is created. It allows for the restriction of folder creation based on the application's use case.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.BeforeImageLoad(System.String)">
+            <summary>
+            Triggers before sending the getImage request to the server.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.BeforeMove(System.String)">
+            <summary>
+            This event is triggered when a file or folder begins to move from its current path through a copy/cut and paste action.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.BeforePopupClose(System.String)">
+            <summary>
+            Triggers before the dialog is closed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.BeforePopupOpen(System.String)">
+            <summary>
+            Triggers before the dialog is opened.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.BeforeRename(System.String)">
+            <summary>
+            This event is triggered when a file or folder is about to be renamed. It allows for the restriction of the rename action for specific folders or files by utilizing the cancel option.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.BeforeSend(System.String)">
+            <summary>
+            Triggers before sending the AJAX request to the server.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.BeforeWebMcpToolExecute(System.String)">
+            <summary>
+            Triggers before a WebMCP tool execution begins.
+            Use this event to inspect, modify, or cancel the tool execution before it takes effect.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.Created(System.String)">
+            <summary>
+            Triggers when the file manager component is created.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.Delete(System.String)">
+            <summary>
+            This event is triggered after the file or folder is deleted successfully. The deleted file or folder details can be retrieved here. Additionally, custom elements' visibility can be managed here based on the application's use case.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.Destroyed(System.String)">
+            <summary>
+            Triggers when the file manager component is destroyed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.Failure(System.String)">
+            <summary>
+            Triggers when the AJAX request is failed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.FileDragStart(System.String)">
+            <summary>
+            Triggers when the file/folder dragging is started.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.FileDragStop(System.String)">
+            <summary>
+            Triggers when the file/folder is about to be dropped at the target.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.FileDragging(System.String)">
+            <summary>
+            Triggers while dragging the file/folder.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.FileDropped(System.String)">
+            <summary>
+            Triggers when the file/folder is dropped.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.FileLoad(System.String)">
+            <summary>
+            Triggers before the file/folder is rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.FileOpen(System.String)">
+            <summary>
+            Triggers before the file/folder is opened.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.FileSelect(System.String)">
+            <summary>
+            Triggers when the file/folder is selected/unselected.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.FileSelection(System.String)">
+            <summary>
+            Triggers before the file/folder is selected.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.FolderCreate(System.String)">
+            <summary>
+            This event is triggered when a folder is successfully created. It provides an opportunity to retrieve details about the newly created folder.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.MenuClick(System.String)">
+            <summary>
+            Triggers when the context menu item is clicked.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.MenuClose(System.String)">
+            <summary>
+            Triggers before the context menu is closed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.MenuOpen(System.String)">
+            <summary>
+            Triggers before the context menu is opened.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.Move(System.String)">
+            <summary>
+            This event is triggered when a file or folder is pasted into the destination path.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.PopupClose(System.String)">
+            <summary>
+            Triggers when the dialog is closed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.PopupOpen(System.String)">
+            <summary>
+            Triggers when the dialog is opened.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.Rename(System.String)">
+            <summary>
+            This event is triggered when a file or folder is successfully renamed. It provides an opportunity to fetch details about the renamed file.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.Search(System.String)">
+            <summary>
+            This event is triggered when a search action occurs in the search bar of the File Manager component. It triggers each character entered in the input during the search process.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.Success(System.String)">
+            <summary>
+            Triggers when the AJAX request is success.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.ToolbarClick(System.String)">
+            <summary>
+            Triggers when the toolbar item is clicked.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.ToolbarCreate(System.String)">
+            <summary>
+            Triggers before creating the toolbar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerBuilder.UploadListCreate(System.String)">
+            <summary>
+            Triggers before rendering each file item in upload dialog box.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerColumnBuilder.AllowResizing(System.Boolean)">
+            <summary>
+            If `allowResizing` set to false, it disables resize option of a particular column.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerColumnBuilder.AllowSorting(System.Boolean)">
+            <summary>
+            If `allowSorting` set to false, then it disables sorting option of a particular column.
+            By default all columns are sortable.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerColumnBuilder.CustomAttributes(System.Object)">
+            <summary>
+            The CSS styles and attributes of the content cells of a particular column can be customized.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerColumnBuilder.CustomFormat(System.Object)">
+            <summary>
+            It is used to change display value with the given format and does not affect the original data.
+            Gets the format from the user which can be standard or custom
+            [`number`](../../common/internationalization/#manipulating-numbers)
+            and [`date`](../../common/internationalization/#manipulating-datetime) formats.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerColumnBuilder.Field(System.String)">
+            <summary>
+            Defines the field name of column which is mapped with mapping name of DataSource.
+            The bounded columns can be sort, filter and group etc.,
+            The `field` name must be a valid JavaScript identifier,
+            the first character must be an alphabet and should not contain spaces and special characters.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerColumnBuilder.Format(System.String)">
+            <summary>
+            It is used to change display value with the given format and does not affect the original data.
+            Gets the format from the user which can be standard or custom
+            [`number`](../../common/internationalization/#manipulating-numbers)
+            and [`date`](../../common/internationalization/#manipulating-datetime) formats.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerColumnBuilder.HeaderTemplate(System.String)">
+            <summary>
+            Defines the column template as string or HTML element ID which is used to add customized element in the column header.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerColumnBuilder.HeaderText(System.String)">
+            <summary>
+            Defines the header text of column which is used to display in column header.
+            If `headerText` is not defined, then field name value will be assigned to header text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerColumnBuilder.HeaderTextAlign(Syncfusion.EJ2.FileManager.TextAlign)">
+            <summary>
+            Define the alignment of column header which is used to align the text of column header.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerColumnBuilder.HideAtMedia(System.String)">
+            <summary>
+            Column visibility can change based on [`Media Queries`](http://cssmediaqueries.com/what-are-css-media-queries.html).
+            `hideAtMedia` accepts only valid Media Queries.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerColumnBuilder.IsPrimaryKey(System.Boolean)">
+            <summary>
+            If `isPrimaryKey` is set to true, considers this column as the primary key constraint.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerColumnBuilder.MaxWidth(System.String)">
+            <summary>
+            Defines the maximum width of the column in pixel or percentage, which will restrict resizing beyond this pixel or percentage.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerColumnBuilder.MaxWidth(System.Double)">
+            <summary>
+            Defines the maximum width of the column in pixel or percentage, which will restrict resizing beyond this pixel or percentage.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerColumnBuilder.MinWidth(System.String)">
+            <summary>
+            Defines the minimum width of the column in pixels or percentage.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerColumnBuilder.MinWidth(System.Double)">
+            <summary>
+            Defines the minimum width of the column in pixels or percentage.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerColumnBuilder.SortComparer(System.String)">
+            <summary>
+            Defines the custom sort comparer function.
+            The sort comparer function has the same functionality like
+            [`Array.sort`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort) sort comparer.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerColumnBuilder.Template(System.String)">
+            <summary>
+            Defines the column template that renders customized element in each cell of the column.
+            It accepts either [template string](https://ej2.syncfusion.com/documentation/common/template-engine/) or HTML element ID.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerColumnBuilder.TextAlign(Syncfusion.EJ2.FileManager.TextAlign)">
+            <summary>
+            Defines the alignment of the column in both header and content cells.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerColumnBuilder.Type(System.String)">
+            <summary>
+            Defines the data type of the column.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerColumnBuilder.Width(System.String)">
+            <summary>
+            Defines the width of the column in pixels or percentage.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerColumnBuilder.Width(System.Double)">
+            <summary>
+            Defines the width of the column in pixels or percentage.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerContextMenuSettingsBuilder.File(System.String[])">
+            <summary>
+            Specifies the array of string or object that is used to configure file items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerContextMenuSettingsBuilder.Folder(System.String[])">
+            <summary>
+            An array of string or object that is used to configure folder items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerContextMenuSettingsBuilder.Layout(System.String[])">
+            <summary>
+            An array of string or object that is used to configure layout items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerContextMenuSettingsBuilder.Visible(System.Boolean)">
+            <summary>
+            Enables or disables the ContextMenu.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerDetailsViewSettingsBuilder.ColumnResizing(System.Boolean)">
+            <summary>
+            If `columnResizing` is set to true, Grid columns can be resized.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerDetailsViewSettingsBuilder.Columns(System.Collections.Generic.List{Syncfusion.EJ2.FileManager.FileManagerColumn})">
+            <summary>
+            Specifies the customizable details view.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.FileManager.SortOrder">
+            <summary>
+            Defines the files sorting order in FileManager.
+            
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.FileManager.ViewType">
+            <summary>
+            Defines the view type of the FileManager.
+            
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.FileManager.TextAlign">
+            <summary>
+            Defines alignments of text, they are
+             Left
+             Right
+             Center
+             Justify
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.FileManager.FilterType">
+            <summary>
+            Specifies the filter type for Search settings of the File Manager.
+            
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.FileManager.FileOpenAction">
+            <summary>
+            Enumerates the actions that can trigger the fileOpen event of the File Manager.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.FileManager.FileOpenAction.DoubleClick">
+            <summary>
+            Specifies that the `fileOpen` event is triggered through a mouse double-click or touch double-tap action.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.FileManager.FileOpenAction.KeyboardEnter">
+            <summary>
+            Specifies that the `fileOpen` event is triggered through the Enter key press.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.FileManager.FileOpenAction.ContextMenu">
+            <summary>
+            Specifies that the `fileOpen` event is triggered through the Open option in the context menu.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.FileManager.FileOpenAction.DragAndDrop">
+            <summary>
+            Specifies that the `fileOpen` event is triggered through a drag-and-drop folder navigation action.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerNavigationPaneSettingsBuilder.MaxWidth(System.String)">
+            <summary>
+            Specifies the maximum width of navigationpane.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerNavigationPaneSettingsBuilder.MaxWidth(System.Double)">
+            <summary>
+            Specifies the maximum width of navigationpane.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerNavigationPaneSettingsBuilder.MinWidth(System.String)">
+            <summary>
+            Specifies the minimum width of navigationpane.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerNavigationPaneSettingsBuilder.MinWidth(System.Double)">
+            <summary>
+            Specifies the minimum width of navigationpane.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerNavigationPaneSettingsBuilder.SortOrder(System.String)">
+            <summary>
+            Specifies a value that indicates how to sort the folders in the navigation pane of the file manager component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerNavigationPaneSettingsBuilder.Visible(System.Boolean)">
+            <summary>
+            Enables or disables the navigation pane.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerSearchSettingsBuilder.AllowSearchOnTyping(System.Boolean)">
+            <summary>
+            Enables or disables the allowSearchOnTyping.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerSearchSettingsBuilder.FilterType(Syncfusion.EJ2.FileManager.FilterType)">
+            <summary>
+            Specifies the filter type while searching the content. The available filter types are:
+             `contains`
+             `startsWith`
+             `endsWith`
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerSearchSettingsBuilder.IgnoreCase(System.Boolean)">
+            <summary>
+            If ignoreCase is set to false, searches files that match exactly,
+            else searches files that are case insensitive(uppercase and lowercase letters treated the same).
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerSearchSettingsBuilder.Placeholder(System.String)">
+            <summary>
+            Specifies the placeholder value to the search input of the File Manager component.
+            It accepts string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerToolbarItemBuilder.Align(Syncfusion.EJ2.Navigations.ItemAlign)">
+            <summary>
+            Specifies the location for aligning Toolbar items on the Toolbar. Each command will be aligned according to the `align` property.
+            The possible values for this property as follows
+             `Left`: To align commands to the left side of the Toolbar.
+             `Center`: To align commands at the center of the Toolbar.
+             `Right`: To align commands to the right side of the Toolbar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerToolbarItemBuilder.CssClass(System.String)">
+            <summary>
+            Defines single/multiple classes (separated by space) to be used for customization of commands.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerToolbarItemBuilder.Disabled(System.Boolean)">
+            <summary>
+            Specifies whether an item should be disabled or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerToolbarItemBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Defines htmlAttributes used to add custom attributes to Toolbar command.
+            Supports HTML attributes such as style, class, etc.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerToolbarItemBuilder.Id(System.String)">
+            <summary>
+            Specifies the unique ID to be used with button or input element of Toolbar items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerToolbarItemBuilder.Name(System.String)">
+            <summary>
+            Specifies the unique name for each toolbar item rendered in File Manager. This name is used to map the toolbar items in the File Manager component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerToolbarItemBuilder.Overflow(Syncfusion.EJ2.Navigations.OverflowOption)">
+            <summary>
+            Specifies the Toolbar command display area when an element's content is too large to fit available space.
+            This is applicable only to `popup` mode. The possible values for this property as follows
+             `Show`:  Always shows the item as the primary priority on the Toolbar.
+             `Hide`: Always shows the item as the secondary priority on the popup.
+             `None`: No priority for display, and as per normal order moves to popup when content exceeds.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerToolbarItemBuilder.PrefixIcon(System.String)">
+            <summary>
+            Defines single/multiple classes separated by space used to specify an icon for the button.
+            The icon will be positioned before the text content if text is available, otherwise the icon alone will be rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerToolbarItemBuilder.ShowAlwaysInPopup(System.Boolean)">
+            <summary>
+            Defines the priority of items to display it in popup always.
+            It allows to maintain toolbar item on popup always but it does not work for toolbar priority items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerToolbarItemBuilder.ShowTextOn(Syncfusion.EJ2.Navigations.DisplayMode)">
+            <summary>
+            Specifies where the button text will be displayed on popup mode of the Toolbar.
+            The possible values for this property as follows
+             `Toolbar`:  Text will be displayed on Toolbar only.
+             `Overflow`: Text will be displayed only when content overflows to popup.
+             `Both`: Text will be displayed on popup and Toolbar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerToolbarItemBuilder.SuffixIcon(System.String)">
+            <summary>
+            Defines single/multiple classes separated by space used to specify an icon for the button.
+            The icon will be positioned after the text content if text is available.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerToolbarItemBuilder.TabIndex(System.Double)">
+            <summary>
+            Specifies the tab order of the Toolbar items. When positive values assigned, it allows to switch focus to the next/previous toolbar items with Tab/ShiftTab keys.
+            By default, user can able to switch between items only via arrow keys.
+            If the value is set to 0 for all tool bar items, then tab switches based on element order.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerToolbarItemBuilder.Template(System.String)">
+            <summary>
+            Specifies the HTML element/element ID as a string that can be added as a Toolbar command.
+            
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerToolbarItemBuilder.Text(System.String)">
+            <summary>
+            Specifies the text to be displayed on the Toolbar button.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerToolbarItemBuilder.TooltipText(System.String)">
+            <summary>
+            Specifies the text to be displayed on hovering the Toolbar button.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerToolbarItemBuilder.Type(Syncfusion.EJ2.Navigations.ItemType)">
+            <summary>
+            Specifies the types of command to be rendered in the Toolbar.
+            Supported types are:
+             `Button`: Creates the Button control with its given properties like text, prefixIcon, etc.
+             `Separator`: Adds a horizontal line that separates the Toolbar commands.
+             `Input`: Creates an input element that is applicable to template rendering with Syncfusion controls like DropDownList,
+            AutoComplete, etc.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerToolbarItemBuilder.Visible(System.Boolean)">
+            <summary>
+            Specifies whether an item should be hidden or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerToolbarItemBuilder.Width(System.String)">
+            <summary>
+            Specifies the width of the Toolbar button commands.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerToolbarItemBuilder.Width(System.Double)">
+            <summary>
+            Specifies the width of the Toolbar button commands.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerToolbarSettingsBuilder.Items(System.String[])">
+            <summary>
+            An array of string or object that is used to configure the toolbar items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerToolbarSettingsBuilder.Visible(System.Boolean)">
+            <summary>
+            Enables or disables the toolbar rendering in the file manager component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerUploadSettingsBuilder.AllowedExtensions(System.String)">
+            <summary>
+            Specifies the extensions of the file types allowed in the file manager component and pass the extensions with comma separators.
+            For example, if you want to upload specific image files, pass allowedExtensions as ".jpg,.png".
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerUploadSettingsBuilder.AutoClose(System.Boolean)">
+            <summary>
+            Defines whether to close the upload dialog after uploading all the files.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerUploadSettingsBuilder.AutoUpload(System.Boolean)">
+            <summary>
+            By default, the FileManager component initiates automatic upload when the files are added in upload queue.
+            If you want to manipulate the files before uploading to server, disable the autoUpload property.
+            The buttons "upload" and "clear" will be hided from file list when the autoUpload property is true.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerUploadSettingsBuilder.ChunkSize(System.Double)">
+            <summary>
+            Specifies the chunk size to split the large file into chunks, and upload it to the server in a sequential order.
+            If the chunk size property has value, the FileManager enables the chunk upload by default.
+            It must be specified in bytes value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerUploadSettingsBuilder.DirectoryUpload(System.Boolean)">
+            <summary>
+            Specifies a Boolean value that indicates whether the folder (directory) can be browsed and uploaded in the FileManager component.
+            This property allows to select or drop to upload the folders (directories) instead of files. When folder upload is enabled, all the folder contents including hierarchy folders and files are considered to upload.
+            Folder (directory) upload is supported for the following file system providers,
+            - Physical provider
+            - NodeJS provider
+            - Azure provider
+            - Amazon S3 provider
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerUploadSettingsBuilder.MaxFileSize(System.Double)">
+            <summary>
+            Specifies the maximum allowed file size to be uploaded in bytes.
+            The property is used to make sure that you cannot upload too large files.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerUploadSettingsBuilder.MinFileSize(System.Double)">
+            <summary>
+            Specifies the minimum file size to be uploaded in bytes.
+            The property is used to make sure that you cannot upload empty files and small files.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerUploadSettingsBuilder.SequentialUpload(System.Boolean)">
+            <summary>
+            Specifies a Boolean value that indicates whether files are uploaded sequentially in the FileManager component.
+            This property allows to select or drop to upload the files. When enabled, files are uploaded one at a time, reducing network load for large files.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerNavigationPaneSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerNavigationPaneSettings.MaxWidth">
+            <summary>
+            Specifies the maximum width of navigationpane.
+            </summary>
+            <value>
+            The default value is "650px"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerNavigationPaneSettings.MinWidth">
+            <summary>
+            Specifies the minimum width of navigationpane.
+            </summary>
+            <value>
+            The default value is "240px"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerNavigationPaneSettings.SortOrder">
+            <summary>
+            Specifies a value that indicates how to sort the folders in the navigation pane of the file manager component.
+            </summary>
+            <value>
+            The default value is "None"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerNavigationPaneSettings.Visible">
+            <summary>
+            Enables or disables the navigation pane.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerNavigationPaneSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerNavigationPaneSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerSearchSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerSearchSettings.AllowSearchOnTyping">
+            <summary>
+            Enables or disables the allowSearchOnTyping.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerSearchSettings.FilterType">
+            <summary>
+            Specifies the filter type while searching the content. The available filter types are:
+             `contains`
+             `startsWith`
+             `endsWith`
+            </summary>
+            <value>
+            The default value is FilterType.Contains
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerSearchSettings.IgnoreCase">
+            <summary>
+            If ignoreCase is set to false, searches files that match exactly,
+            else searches files that are case insensitive(uppercase and lowercase letters treated the same).
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerSearchSettings.Placeholder">
+            <summary>
+            Specifies the placeholder value to the search input of the File Manager component.
+            It accepts string.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerSearchSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerSearchSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerToolbarItem.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerToolbarItem.Align">
+            <summary>
+            Specifies the location for aligning Toolbar items on the Toolbar. Each command will be aligned according to the `align` property.
+            The possible values for this property as follows
+             `Left`: To align commands to the left side of the Toolbar.
+             `Center`: To align commands at the center of the Toolbar.
+             `Right`: To align commands to the right side of the Toolbar.
+            </summary>
+            <value>
+            The default value is Syncfusion.EJ2.Navigations.ItemAlign.Left
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerToolbarItem.CssClass">
+            <summary>
+            Defines single/multiple classes (separated by space) to be used for customization of commands.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerToolbarItem.Disabled">
+            <summary>
+            Specifies whether an item should be disabled or not.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerToolbarItem.HtmlAttributes">
+            <summary>
+            Defines htmlAttributes used to add custom attributes to Toolbar command.
+            Supports HTML attributes such as style, class, etc.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerToolbarItem.Id">
+            <summary>
+            Specifies the unique ID to be used with button or input element of Toolbar items.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerToolbarItem.Name">
+            <summary>
+            Specifies the unique name for each toolbar item rendered in File Manager. This name is used to map the toolbar items in the File Manager component.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerToolbarItem.Overflow">
+            <summary>
+            Specifies the Toolbar command display area when an element's content is too large to fit available space.
+            This is applicable only to `popup` mode. The possible values for this property as follows
+             `Show`:  Always shows the item as the primary priority on the Toolbar.
+             `Hide`: Always shows the item as the secondary priority on the popup.
+             `None`: No priority for display, and as per normal order moves to popup when content exceeds.
+            </summary>
+            <value>
+            The default value is Syncfusion.EJ2.Navigations.OverflowOption.None
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerToolbarItem.PrefixIcon">
+            <summary>
+            Defines single/multiple classes separated by space used to specify an icon for the button.
+            The icon will be positioned before the text content if text is available, otherwise the icon alone will be rendered.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerToolbarItem.ShowAlwaysInPopup">
+            <summary>
+            Defines the priority of items to display it in popup always.
+            It allows to maintain toolbar item on popup always but it does not work for toolbar priority items.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerToolbarItem.ShowTextOn">
+            <summary>
+            Specifies where the button text will be displayed on popup mode of the Toolbar.
+            The possible values for this property as follows
+             `Toolbar`:  Text will be displayed on Toolbar only.
+             `Overflow`: Text will be displayed only when content overflows to popup.
+             `Both`: Text will be displayed on popup and Toolbar.
+            </summary>
+            <value>
+            The default value is Syncfusion.EJ2.Navigations.DisplayMode.Both
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerToolbarItem.SuffixIcon">
+            <summary>
+            Defines single/multiple classes separated by space used to specify an icon for the button.
+            The icon will be positioned after the text content if text is available.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerToolbarItem.TabIndex">
+            <summary>
+            Specifies the tab order of the Toolbar items. When positive values assigned, it allows to switch focus to the next/previous toolbar items with Tab/ShiftTab keys.
+            By default, user can able to switch between items only via arrow keys.
+            If the value is set to 0 for all tool bar items, then tab switches based on element order.
+            </summary>
+            <value>
+            The default value is -1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerToolbarItem.Template">
+            <summary>
+            Specifies the HTML element/element ID as a string that can be added as a Toolbar command.
+            
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerToolbarItem.Text">
+            <summary>
+            Specifies the text to be displayed on the Toolbar button.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerToolbarItem.TooltipText">
+            <summary>
+            Specifies the text to be displayed on hovering the Toolbar button.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerToolbarItem.Type">
+            <summary>
+            Specifies the types of command to be rendered in the Toolbar.
+            Supported types are:
+             `Button`: Creates the Button control with its given properties like text, prefixIcon, etc.
+             `Separator`: Adds a horizontal line that separates the Toolbar commands.
+             `Input`: Creates an input element that is applicable to template rendering with Syncfusion controls like DropDownList,
+            AutoComplete, etc.
+            </summary>
+            <value>
+            The default value is Syncfusion.EJ2.Navigations.ItemType.Button
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerToolbarItem.Visible">
+            <summary>
+            Specifies whether an item should be hidden or not.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerToolbarItem.Width">
+            <summary>
+            Specifies the width of the Toolbar button commands.
+            </summary>
+            <value>
+            The default value is "auto"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerToolbarItems.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManager.FileManagerToolbarItems.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerToolbarItems.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerToolbarSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerToolbarSettings.Items">
+            <summary>
+            An array of string or object that is used to configure the toolbar items.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerToolbarSettings.Visible">
+            <summary>
+            Enables or disables the toolbar rendering in the file manager component.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerToolbarSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerToolbarSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerUploadSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerUploadSettings.AllowedExtensions">
+            <summary>
+            Specifies the extensions of the file types allowed in the file manager component and pass the extensions with comma separators.
+            For example, if you want to upload specific image files, pass allowedExtensions as ".jpg,.png".
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerUploadSettings.AutoClose">
+            <summary>
+            Defines whether to close the upload dialog after uploading all the files.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerUploadSettings.AutoUpload">
+            <summary>
+            By default, the FileManager component initiates automatic upload when the files are added in upload queue.
+            If you want to manipulate the files before uploading to server, disable the autoUpload property.
+            The buttons "upload" and "clear" will be hided from file list when the autoUpload property is true.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerUploadSettings.ChunkSize">
+            <summary>
+            Specifies the chunk size to split the large file into chunks, and upload it to the server in a sequential order.
+            If the chunk size property has value, the FileManager enables the chunk upload by default.
+            It must be specified in bytes value.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerUploadSettings.DirectoryUpload">
+            <summary>
+            Specifies a Boolean value that indicates whether the folder (directory) can be browsed and uploaded in the FileManager component.
+            This property allows to select or drop to upload the folders (directories) instead of files. When folder upload is enabled, all the folder contents including hierarchy folders and files are considered to upload.
+            Folder (directory) upload is supported for the following file system providers,
+            - Physical provider
+            - NodeJS provider
+            - Azure provider
+            - Amazon S3 provider
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerUploadSettings.MaxFileSize">
+            <summary>
+            Specifies the maximum allowed file size to be uploaded in bytes.
+            The property is used to make sure that you cannot upload too large files.
+            </summary>
+            <value>
+            The default value is 30000000
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerUploadSettings.MinFileSize">
+            <summary>
+            Specifies the minimum file size to be uploaded in bytes.
+            The property is used to make sure that you cannot upload empty files and small files.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerUploadSettings.SequentialUpload">
+            <summary>
+            Specifies a Boolean value that indicates whether files are uploaded sequentially in the FileManager component.
+            This property allows to select or drop to upload the files. When enabled, files are uploaded one at a time, reducing network load for large files.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerUploadSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.FileManagerUploadSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="T:Syncfusion.EJ2.EJ2">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.FileManager(System.String)">
+            <summary>
+              Represents the Essential JS 2 Angular FileManager Component. 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.FileManager(System.String,Syncfusion.EJ2.FileManager.FileManager)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.FileManager(System.String,Syncfusion.EJ2.FileManager.FileManager,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.FileManagerExtensions">
+            <summary>
+            Extension methods for FileManager components.
+            Resolves Html.EJS().X() calls after the project split by targeting EJ2Base,
+            which EJ2For&lt;TModel&gt; inherits — no view changes required.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManagerExtensions.FileManager(Syncfusion.EJ2.EJ2Base,System.String)">
+            <summary>FileManager component — id only.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManagerExtensions.FileManager(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.FileManager.FileManager)">
+            <summary>FileManager component — id + Model.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.FileManagerExtensions.FileManager(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.FileManager.FileManager,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <summary>FileManager component — id + Model + htmlAttr.</summary>
+        </member>
+    </members>
+</doc>
