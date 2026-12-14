@@ -1,37 +1,50 @@
-# Syncfusion<sup>&reg;</sup> ASP.NET Core Component Examples
+# Syncfusion<sup>&reg;</sup> ASP.NET Core File Manager Control Examples
 
-This repository contains the demos of [Syncfusion<sup>&reg;</sup> ASP.NET Core Components](https://www.syncfusion.com/aspnet-core-ui-controls/). This is the best place to check the controls to get more insight into the usage of APIs.
+This repository contains the demos of the [Syncfusion<sup>&reg;</sup> ASP.NET Core File Manager](https://help.syncfusion.com/file-manager-sdk/asp-net-core/getting-started) control. It demonstrates the features and APIs of the File Manager control.
 
-The following topics can help you to use the Syncfusion<sup>&reg;</sup> ASP.NET Core Components and run this application in your local.
+The following topics can help you to use the Syncfusion<sup>&reg;</sup> ASP.NET Core File Manager control and run this application in your local.
 
 * [Requirements to run the demo](#requirements-to-run-the-demo)
 * [How to run the demo](#run-the-demo-using-net-cli)
-* [ASP.NET Core documentation](https://ej2.syncfusion.com/aspnetcore/documentation/introduction)
-* [ASP.NET Core Components Catalog](#aspnet-core-components-catalog)
+* [ASP.NET Core File Manager documentation](https://help.syncfusion.com/file-manager-sdk/asp-net-core/getting-started)
+* [ASP.NET Core Controls Catalog](#aspnet-core-controls-catalog)
 * [License](#license)
 * [Support and feedback](#support-and-feedback)
 
 ## Requirements to run the demo
 
+* [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0), [.NET 9 SDK](https://dotnet.microsoft.com/download/dotnet/9.0), or [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
 * [System requirements](https://ej2.syncfusion.com/aspnetcore/documentation/system-requirements/)
 
 ## Overview
 
-This repository contains the .NET 8 and .NET 9 project and solution files.
+This repository contains the .NET 8, .NET 9, and .NET 10 project and solution files for the Syncfusion<sup>&reg;</sup> ASP.NET Core File Manager demos.
 
 ### Run the demo using .NET CLI
 
-* Open the command prompt from the demos directory.
-* Run the demo using the following command.
+* Open the command prompt from the `ASP.NET Core` directory.
+* Restore dependencies and run the demo using the following commands:
 
-   To run .NET 8 ASP.NET Core project
-   > `dotnet run --project EJ2CoreSampleBrowser_NET8.csproj`
+  To run .NET 8 ASP.NET Core project:
 
-   To run .NET 9 ASP.NET Core project
-   > `dotnet run --project EJ2CoreSampleBrowser_NET9.csproj`
-   
-   To run .NET 10 ASP.NET Core project
-   > `dotnet run --project EJ2CoreSampleBrowser_NET10.csproj`
+  ```bash
+  dotnet restore EJ2CoreSampleBrowser_NET8.csproj
+  dotnet run --project EJ2CoreSampleBrowser_NET8.csproj
+  ```
+
+  To run .NET 9 ASP.NET Core project:
+
+  ```bash
+  dotnet restore EJ2CoreSampleBrowser_NET9.csproj
+  dotnet run --project EJ2CoreSampleBrowser_NET9.csproj
+  ```
+
+  To run .NET 10 ASP.NET Core project:
+
+  ```bash
+  dotnet restore EJ2CoreSampleBrowser_NET10.csproj
+  dotnet run --project EJ2CoreSampleBrowser_NET10.csproj
+  ```
 
 ### Run the demo using Visual Studio
 
@@ -46,7 +59,7 @@ This repository contains the .NET 8 and .NET 9 project and solution files.
 
 * Press `Ctrl + F5` to run the demo.
 
-## ASP.NET Core Components Catalog
+## ASP.NET Core Controls Catalog
 
 <table id="table">
     <tbody>
@@ -206,7 +219,7 @@ This repository contains the .NET 8 and .NET 9 project and solution files.
 
 ## License
 
-Syncfusion<sup>&reg;</sup> ASP.NET Core Components is available under the Syncfusion<sup>&reg;</sup> Essential Studio<sup>&reg;</sup> program, and can be licensed either under the Syncfusion<sup>&reg;</sup> Community License Program or the Syncfusion<sup>&reg;</sup> commercial license.
+Syncfusion<sup>&reg;</sup> ASP.NET Core Controls is available under the Syncfusion<sup>&reg;</sup> Essential Studio<sup>&reg;</sup> program, and can be licensed either under the Syncfusion<sup>&reg;</sup> Community License Program or the Syncfusion<sup>&reg;</sup> commercial license.
 
 To be qualified for the Syncfusion<sup>&reg;</sup> Community License Program, you must have gross revenue of less than one (1) million U.S. dollars (USD 1,000,000.00) per year and have less than five (5) developers in your organization, and agree to be bound by Syncfusion<sup>&reg;</sup> terms and conditions.
 
@@ -228,5 +241,5 @@ The Syncfusion<sup>&reg;</sup> license that contains the terms and conditions ca
 ## See also
 
 * [ASP.NET Core Documentation](https://ej2.syncfusion.com/aspnetcore/documentation/introduction)
-* [ASP.NET Core Components](https://www.syncfusion.com/aspnet-core-ui-controls/)
+* [ASP.NET Core Controls](https://www.syncfusion.com/aspnet-core-ui-controls/)
 * [ASP.NET Core Live Demos](https://ej2.syncfusion.com/aspnetcore/demos/)

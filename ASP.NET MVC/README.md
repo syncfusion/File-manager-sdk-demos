@@ -1,34 +1,32 @@
-# Syncfusion<sup>&reg;</sup> ASP.NET MVC Components Examples
+# Syncfusion<sup>&reg;</sup> ASP.NET MVC File Manager Control Examples
 
-This repository contains the demos of [Syncfusion<sup>&reg;</sup> ASP.NET MVC Components](https://www.syncfusion.com/aspnet-mvc-ui-controls/). This is the best place to check our controls to get more insight into the usage of APIs.
+This repository contains the demos of the [Syncfusion<sup>&reg;</sup> ASP.NET MVC File Manager](https://help.syncfusion.com/file-manager-sdk/asp-net-mvc/getting-started) control. It demonstrates the features and APIs of the File Manager control.
 
-The following topics can help you to use the Syncfusion<sup>&reg;</sup> ASP.NET MVC Components and run this application in your local.
+The following topics can help you to use the Syncfusion<sup>&reg;</sup> ASP.NET MVC File Manager control and run this application in your local.
 
 * [Requirements to run the demo](#requirements-to-run-the-demo)
 * [How to run the demo](#how-to-run-the-demo)
-* [ASP.NET MVC documentation](https://ej2.syncfusion.com/aspnetmvc/documentation/introduction)
-* [ASP.NET MVC Components Catalog](#aspnet-mvc-components-catalog)
+* [ASP.NET MVC File Manager documentation](https://help.syncfusion.com/file-manager-sdk/asp-net-mvc/getting-started)
+* [ASP.NET MVC Controls Catalog](#aspnet-mvc-controls-catalog)
 * [License](#license)
 * [Support and feedback](#support-and-feedback)
 
 ## Requirements to run the demo
 
+* Visual Studio with the **ASP.NET and web development** workload and the **.NET Framework 4.6.2 targeting pack** installed.
 * [System requirements](https://ej2.syncfusion.com/aspnetmvc/documentation/system-requirements/)
 
 ## How to run the demo
 
-* Clone the repository.
-* Open the command prompt and run the command `npm install` to install the required node modules.
-* [Download](https://www.nuget.org/downloads) 'nuget.exe' and place it root directory.
-* Next, run the `gulp mvc-version-update` command to update the package versions to their latest versions.
-* Open the `EJ2MVCSampleBrowser.sln` file using Visual Studio 2019/2022.
-* Press `Ctrl + F5` to run the sample.
+* Open `EJ2MVCSampleBrowser.sln` in Visual Studio.
+* In Solution Explorer, right-click the solution and select **Restore NuGet Packages**, and wait for the restore to finish.
+* Select **IIS Express** in the run target dropdown, then press `Ctrl+F5` to run without debugging, or `F5` to run with debugging.
 
 ## Troubleshoot
 
 * If you encounter any problems while restoring NuGet packages, you may need to unload and reload with dependencies.
 
-## ASP.NET MVC Components Catalog
+## ASP.NET MVC Controls Catalog
 
 <table id="table">
     <tbody>
@@ -189,7 +187,7 @@ The following topics can help you to use the Syncfusion<sup>&reg;</sup> ASP.NET 
 
 ## License
 
-Syncfusion<sup>&reg;</sup> ASP.NET MVC Components is available under the Syncfusion<sup>&reg;</sup> Essential Studio<sup>&reg;</sup> program, and can be licensed either under the Syncfusion<sup>&reg;</sup> Community License Program or the Syncfusion<sup>&reg;</sup> commercial license.
+Syncfusion<sup>&reg;</sup> ASP.NET MVC Controls is available under the Syncfusion<sup>&reg;</sup> Essential Studio<sup>&reg;</sup> program, and can be licensed either under the Syncfusion<sup>&reg;</sup> Community License Program or the Syncfusion<sup>&reg;</sup> commercial license.
 
 To be qualified for the Syncfusion<sup>&reg;</sup> Community License Program you must have a gross revenue of less than one (1) million U.S. dollars (USD 1,000,000.00) per year and have less than five (5) developers in your organization, and agree to be bound by Syncfusion<sup>&reg;</sup> terms and conditions.
 
@@ -211,5 +209,5 @@ The Syncfusion<sup>&reg;</sup> license that contains the terms and conditions ca
 ## See also
 
 * [ASP.NET MVC documentation](https://ej2.syncfusion.com/aspnetmvc/documentation/introduction)
-* [ASP.NET MVC components](https://www.syncfusion.com/aspnet-mvc-ui-controls/)
+* [ASP.NET MVC controls](https://www.syncfusion.com/aspnet-mvc-ui-controls/)
 * [ASP.NET MVC live demos](https://ej2.syncfusion.com/aspnetmvc/demos/)
